@@ -17,13 +17,13 @@ The calendar file is a xml file like the one JDemetra+ would write when
 defining a calendar in the Graphical User Interface.
 }
 \examples{
-\dontshow{if (rjd3jars::check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
-
-\donttest{
-file <- system.file("workspaces", "workspace_test", "Calendars",
-                    "Calendars.xml", package = "rjd3workspace")
-my_calendar <- read_calendars(file)
-my_calendar
+if (rjd3jars::check_java_version(silent = TRUE)) {
+    \donttest{
+    file <- system.file("workspaces", "workspace_test", "Calendars",
+                        "Calendars.xml", package = "rjd3workspace")
+    my_calendar <- read_calendars(file)
+    my_calendar
+    }
 }
-\dontshow{\}) # examplesIf}
+
 }
