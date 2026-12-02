@@ -353,7 +353,7 @@ rws3$processing$`SAProcessing-1`$`RF0811`$estimationSpec
 #> 
 #> Pre-specified outliers: 2
 #>  - LS.2024-01, coefficient: 0 (INITIAL)
-#>  - AO.2020-03, coefficient: -23.2364877397156 (INITIAL)
+#>  - AO.2020-03, coefficient: -23.2364878455127 (INITIAL)
 #> Ramps: No
 #> 
 #> Outliers

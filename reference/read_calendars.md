@@ -22,12 +22,14 @@ a list of `JD3_CALENDAR` objects
 ## Examples
 
 ``` r
-
-# \donttest{
-file <- system.file("workspaces", "workspace_test", "Calendars",
-                    "Calendars.xml", package = "rjd3workspace")
-my_calendar <- read_calendars(file)
-my_calendar
+if (rjd3jars::check_java_version(silent = TRUE)) {
+    # \donttest{
+    file <- system.file("workspaces", "workspace_test", "Calendars",
+                        "Calendars.xml", package = "rjd3workspace")
+    my_calendar <- read_calendars(file)
+    my_calendar
+    # }
+}
 #> $Test_Calendar
 #> Holiday:
 #>  - Fixed day: month=1, day=1
@@ -38,5 +40,4 @@ my_calendar
 #> 
 #> Mean correction: Yes
 #> 
-# }
 ```
