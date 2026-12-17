@@ -7,6 +7,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated JARS from jdplus-main to [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
+
 ## [3.9.0] - 2026-09-29
 
 ### Changed
