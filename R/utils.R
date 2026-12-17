@@ -287,13 +287,14 @@ x13_write_spec <- function(spec, file) {
 #'
 #' @returns a list of `JD3_CALENDAR` objects
 #'
-#' @examplesIf rjd3jars::check_java_version(silent = TRUE)
-#'
-#' \donttest{
-#' file <- system.file("workspaces", "workspace_test", "Calendars",
-#'                     "Calendars.xml", package = "rjd3workspace")
-#' my_calendar <- read_calendars(file)
-#' my_calendar
+#' @examples
+#' if (rjd3jars::check_java_version(silent = TRUE)) {
+#'     \donttest{
+#'     file <- system.file("workspaces", "workspace_test", "Calendars",
+#'                         "Calendars.xml", package = "rjd3workspace")
+#'     my_calendar <- read_calendars(file)
+#'     my_calendar
+#'     }
 #' }
 #'
 #' @export

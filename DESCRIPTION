@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3workspace
 Title: Wrangling 'JDemetra+ 3.x' Workspaces
-Version: 3.9.0
+Version: 3.10.0
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -24,18 +24,18 @@ Depends:
 Imports:
     methods,
     rJava (>= 1.0-6),
-    rjd3jars (>= 0.0.6),
-    rjd3providers (>= 3.9.0),
-    rjd3toolkit (>= 3.9.0),
-    rjd3tramoseats (>= 3.9.0),
-    rjd3x13 (>= 3.9.0),
+    rjd3jars (>= 0.0.7),
+    rjd3providers (>= 3.10.0),
+    rjd3toolkit (>= 3.10.0),
+    rjd3tramoseats (>= 3.10.0),
+    rjd3x13 (>= 3.10.0),
     tools,
     utils
 Suggests: 
     knitr,
     rmarkdown,
     testthat (>= 3.0.0)
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 Config/testthat/edition: 3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
