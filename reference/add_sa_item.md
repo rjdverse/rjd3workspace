@@ -84,7 +84,7 @@ rws$processing$sap1$series_4
 #> [1] ""
 #> 
 #> $id
-#> [1] "65cbe378-6ba6-4450-a5d8-7b0e75425bec"
+#> [1] "0c719301-c09c-47ab-92c2-83a0c0fc08e7"
 #> 
 #> attr(,"class")
 #> [1] "JD3_TSMONIKER"
@@ -181,7 +181,7 @@ rws$processing$sap1$series_4
 #> Estimate
 #> Model span: All 
 #> Tolerance: 1e-07
-#> Exact ML: No
+#> Exact ML: Yes
 #> Unit root limit: 0.96
 #> 
 #> Transformation
@@ -240,7 +240,7 @@ rws$processing$sap1$series_4
 #> Estimate
 #> Model span: All 
 #> Tolerance: 1e-07
-#> Exact ML: No
+#> Exact ML: Yes
 #> Unit root limit: 0.96
 #> 
 #> Transformation
@@ -299,7 +299,7 @@ rws$processing$sap1$series_4
 #> Estimate
 #> Model span: All 
 #> Tolerance: 1e-07
-#> Exact ML: No
+#> Exact ML: Yes
 #> Unit root limit: 0.96
 #> 
 #> Transformation
@@ -369,6 +369,6 @@ rws$processing$sap1$series_4
 
 # Writing the workspace
 save_workspace(jws, file.path(dir, "workspace.xml"))
-#> The workspace will be written to /tmp/Rtmp5ulBhT/workspace.xml.
+#> The workspace will be written to /tmp/Rtmp9JPBof/workspace.xml.
 # }
 ```

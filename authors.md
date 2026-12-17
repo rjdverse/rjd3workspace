@@ -20,12 +20,12 @@ Source:
 
 Palate J, Quartier-la-Tente A, Barthelemy T, Smyk A, Delaune E (2026).
 *rjd3workspace: Wrangling 'JDemetra+ 3.x' Workspaces*. R package version
-3.9.0.9000, <https://github.com/rjdverse/rjd3workspace>.
+3.10.0, <https://github.com/rjdverse/rjd3workspace>.
 
     @Manual{,
       title = {rjd3workspace: Wrangling 'JDemetra+ 3.x' Workspaces},
       author = {Jean Palate and Alain Quartier-la-Tente and Tanguy Barthelemy and Anna Smyk and Eulalie Delaune},
       year = {2026},
-      note = {R package version 3.9.0.9000},
+      note = {R package version 3.10.0},
       url = {https://github.com/rjdverse/rjd3workspace},
     }
