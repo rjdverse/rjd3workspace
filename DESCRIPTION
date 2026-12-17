@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3workspace
 Title: Wrangling 'JDemetra+ 3.x' Workspaces
-Version: 3.9.0.9000
+Version: 3.10.0
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -24,11 +24,11 @@ Depends:
 Imports:
     methods,
     rJava (>= 1.0-6),
-    rjd3jars (>= 0.0.6),
-    rjd3providers (>= 3.9.0),
-    rjd3toolkit (>= 3.9.0),
-    rjd3tramoseats (>= 3.9.0),
-    rjd3x13 (>= 3.9.0),
+    rjd3jars (>= 0.0.7),
+    rjd3providers (>= 3.10.0),
+    rjd3toolkit (>= 3.10.0),
+    rjd3tramoseats (>= 3.10.0),
+    rjd3x13 (>= 3.10.0),
     tools,
     utils
 Suggests: 
@@ -49,9 +49,3 @@ Collate:
     'update_path.R'
     'workspace.R'
     'zzz.R'
-Remotes: 
-    github::rjdverse/rjd3jars,
-    github::rjdverse/rjd3providers,
-    github::rjdverse/rjd3toolkit,
-    github::rjdverse/rjd3tramoseats,
-    github::rjdverse/rjd3x13
